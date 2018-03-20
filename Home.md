@@ -1,0 +1,2 @@
+Cursor Locker is a simple tool for Windows that allows users to lock the cursor to any open window.
+This is mostly useful for games in multi-monitor setups if the game itself does not restrict mouse movement.
